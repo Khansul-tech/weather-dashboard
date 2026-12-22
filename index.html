@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="dashboard">
+
+        <header class="header">
+            <div>
+                <p class="tagline">WEATHER • FORECAST</p>
+                <h1>Weather Dashboard</h1>
+                <p class="subtitle">Discover the weather around you.</p>
+            </div>
+            <div class="header-icon">🌤️</div>
+        </header>
+
+        <section class="search-section">
+            <form id="searchForm">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                    aria-label="City name"
+                    required
+                >
+                <button type="submit" id="searchBtn">
+                    Search 🔍
+                </button>
+            </form>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="recent-section">
+            <h3>Recent Searches</h3>
+            <div id="recentCities" class="recent-cities">
+                <p>No recent searches yet.</p>
+            </div>
+        </section>
+
+        <section id="weatherSection" hidden>
+
+            <div class="current-weather">
+                <div class="current-info">
+                    <p id="cityName">City Name</p>
+                    <p id="weatherDescription">Weather</p>
+                    <h2 id="temperature">--°C</h2>
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">
+                    🌤️
+                </div>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="windSpeed">-- km/h</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3 id="feelsLike">-- °C</h3>
+                </div>
+
+            </div>
+
+            <section class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <div id="forecastCards" class="forecast-cards">
+                </div>
+            </section>
+
+        </section>
+
+        <footer>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
